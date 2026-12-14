@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:24:56.280Z",
+  "updatedAt": "2026-12-14T08:42:07.088Z",
   "games": {
     "17290214724": {
       "universeId": 5915413518,
@@ -10,13 +10,15 @@
       "created": "2024-04-26T11:13:08.213Z",
       "updated": "2026-12-06T19:39:02.283Z",
       "playing": 0,
-      "visits": 9482,
+      "visits": 9483,
       "favorites": 54,
       "likes": 34,
       "dislikes": 6,
       "icon": "https://tr.rbxcdn.com/180DAY-7f8db9b4a3fa66ee643560bc38c62573/512/512/Image/Png/noFilter",
       "screenshots": [
         "https://tr.rbxcdn.com/180DAY-5c8cdc77c1e2c04e3b3a1f854915829c/768/432/Image/Png/noFilter",
+        "https://tr.rbxcdn.com/180DAY-9a65dc23e1baab8c23913aa1a176ed1b/768/432/Image/Png/noFilter",
+        "https://tr.rbxcdn.com/180DAY-869b6a6bec03db8f3cbd7892878e19d2/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-24d3f1755dc7d9516f50296477081074/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-1145d11a4fd20b052179471f9a35341a/768/432/Image/Png/noFilter"
       ]
@@ -48,7 +50,7 @@
       "created": "2024-10-01T11:58:56.743Z",
       "updated": "2026-11-13T13:28:54.584Z",
       "playing": 0,
-      "visits": 1312,
+      "visits": 1314,
       "favorites": 62,
       "likes": 39,
       "dislikes": 2,
