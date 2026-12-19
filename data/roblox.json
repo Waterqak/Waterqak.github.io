@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:42:02.392Z",
+  "updatedAt": "2026-12-19T20:07:19.589Z",
   "games": {
     "17290214724": {
       "universeId": 5915413518,
@@ -10,7 +10,7 @@
       "created": "2024-04-26T11:13:08.213Z",
       "updated": "2026-12-06T19:39:02.283Z",
       "playing": 0,
-      "visits": 9503,
+      "visits": 9505,
       "favorites": 54,
       "likes": 34,
       "dislikes": 6,
@@ -50,7 +50,7 @@
       "created": "2024-10-01T11:58:56.743Z",
       "updated": "2026-12-19T11:38:59.503Z",
       "playing": 0,
-      "visits": 1316,
+      "visits": 1318,
       "favorites": 63,
       "likes": 39,
       "dislikes": 2,
