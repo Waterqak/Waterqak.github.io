@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:37:52.755Z",
+  "updatedAt": "2026-12-19T11:42:02.392Z",
   "games": {
     "17290214724": {
       "universeId": 5915413518,
@@ -10,7 +10,7 @@
       "created": "2024-04-26T11:13:08.213Z",
       "updated": "2026-12-06T19:39:02.283Z",
       "playing": 0,
-      "visits": 9502,
+      "visits": 9503,
       "favorites": 54,
       "likes": 34,
       "dislikes": 6,
@@ -48,10 +48,10 @@
       "genre": "All",
       "maxPlayers": 30,
       "created": "2024-10-01T11:58:56.743Z",
-      "updated": "2026-11-13T13:28:54.584Z",
+      "updated": "2026-12-19T11:38:59.503Z",
       "playing": 0,
       "visits": 1316,
-      "favorites": 62,
+      "favorites": 63,
       "likes": 39,
       "dislikes": 2,
       "icon": "https://tr.rbxcdn.com/180DAY-8a06c431ad071e03914deafc03aa434e/512/512/Image/Png/noFilter",
