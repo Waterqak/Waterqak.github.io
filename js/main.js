@@ -546,11 +546,32 @@ function initCursorTrail() {
     });
 }
 
+function setMobileMenuOpen(open, restoreFocus = false) {
+    const menu = document.getElementById('mobile-menu');
+    const toggle = document.querySelector('.mobile-menu-toggle');
+    if (!menu) return;
+
+    menu.classList.toggle('open', open);
+    menu.inert = !open;
+    menu.setAttribute('aria-hidden', String(!open));
+
+    if (toggle) {
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+
+    if (open) {
+        menu.querySelector('.mobile-menu-close')?.focus();
+    } else if (restoreFocus && toggle) {
+        toggle.focus();
+    }
+}
+
 function toggleMenu() {
     const menu = document.getElementById('mobile-menu');
     if (!menu) return;
     const wasOpen = menu.classList.contains('open');
-    menu.classList.toggle('open');
+    setMobileMenuOpen(!wasOpen, true);
     playSfx(wasOpen ? 'close' : 'open', 0.4);
 }
 
@@ -620,8 +641,19 @@ function initLogoEgg() {
 }
 
 function initMobileLinks() {
+    // Keep the closed drawer out of keyboard navigation and the accessibility tree.
+    setMobileMenuOpen(false);
+
     document.querySelectorAll('#mobile-menu a').forEach(a => {
-        a.addEventListener('click', () => { document.getElementById('mobile-menu')?.classList.remove('open'); });
+        a.addEventListener('click', () => setMobileMenuOpen(false, true));
+    });
+
+    document.addEventListener('keydown', event => {
+        const menu = document.getElementById('mobile-menu');
+        if (event.key === 'Escape' && menu?.classList.contains('open')) {
+            event.preventDefault();
+            setMobileMenuOpen(false, true);
+        }
     });
 }
 
