@@ -68,13 +68,13 @@
       </div>
 
       <button type="button" class="nav-contact" onclick="navigateTo('contact');playClick()">Contact <span aria-hidden="true">↗</span></button>
-      <button type="button" class="mobile-menu-toggle" onclick="toggleMenu();playClick()" aria-label="Open menu">
+      <button type="button" class="mobile-menu-toggle" onclick="toggleMenu();playClick()" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
         <i data-lucide="menu" aria-hidden="true"></i><span>Menu</span>
       </button>
     </div>
   </nav>
 
-  <div id="mobile-menu" aria-label="Mobile navigation">
+  <div id="mobile-menu" role="navigation" aria-label="Mobile navigation" inert aria-hidden="true">
     <button type="button" class="mobile-menu-close" onclick="toggleMenu();playClick()" aria-label="Close menu">
       <i data-lucide="x" aria-hidden="true"></i>
     </button>
@@ -96,7 +96,7 @@
   </div>
 
   <!-- PAGES -->
-  <div id="app">
+  <div id="app" tabindex="-1">
 
     <!-- 01 HOME / INTRO -->
     <div id="pg-home" class="page active">
@@ -247,21 +247,16 @@
 
   </div>
 
-  <script>
-    (() => {
-      const v = Date.now();
-
-      document.write('<script src="js/config.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/roblox.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/main.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/hub.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/commission.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/work.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/rbxlive.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/fit.js?v=' + v + '"><\/script>');
-      document.write('<script src="js/fx.js?v=' + v + '"><\/script>');
-    })();
-  </script>
+  <!-- Deferred in dependency order; stable URLs allow browser caching. -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/roblox.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/hub.js"></script>
+  <script defer src="js/commission.js"></script>
+  <script defer src="js/work.js"></script>
+  <script defer src="js/rbxlive.js"></script>
+  <script defer src="js/fit.js"></script>
+  <script defer src="js/fx.js"></script>
 
 </body>
 
